@@ -237,7 +237,8 @@ section{scroll-margin-top:66px}
 .speaker-body h3{font-size:24px}
 .speaker-body p{color:var(--n-500);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
 .speaker-body .speaker-topic{align-self:flex-start;margin-bottom:4px;padding:5px 9px;border-radius:var(--r-sm);background:var(--accent-800);color:var(--accent-300);font-size:11px;font-weight:600;letter-spacing:.14em}
-@media (max-width:760px){.speakers{grid-template-columns:1fr;max-width:420px}}
+.speaker-body .speaker-desc{display:none;margin-top:10px;padding-top:12px;border-top:1px solid var(--n-800);color:var(--n-300);font-size:15px;letter-spacing:0;text-transform:none;line-height:1.5}
+@media (max-width:760px){.speakers{grid-template-columns:1fr;max-width:420px}.speakers-intro{display:none}.speaker-body .speaker-desc{display:block}}
 
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px)}
@@ -578,20 +579,20 @@ footer .wrap{padding-top:24px}
     <div class="sec-head">
       <span class="kicker">Palestrantes</span>
       <h2 id="palestrantes-title">Referências da barbearia no palco</h2>
-      <p>Will Salon (São Paulo) mostra fade e barba, Diogo Silva (Recife) traz o corte na tesoura e Lucas Monzo (São Paulo) fala sobre gestão e liderança. Três referências para uma edição Memorável.</p>
+      <p><span class="speakers-intro">Will Salon (São Paulo) mostra fade e barba, Diogo Silva (Recife) traz o corte na tesoura e Lucas Monzo (São Paulo) fala sobre gestão e liderança. </span>Três referências para uma edição Memorável.</p>
     </div>
     <div class="speakers">
       <article class="speaker">
         <div class="speaker-photo"><img src="assets/will-salon.webp?v=2" alt="Will Salon, palestrante do Fortal Barber" width="697" height="1200" loading="lazy"></div>
-        <div class="speaker-body"><p class="speaker-topic">Fade + barba</p><h3>Will Salon</h3><p>São Paulo · SP</p></div>
+        <div class="speaker-body"><p class="speaker-topic">Fade + barba</p><h3>Will Salon</h3><p>São Paulo · SP</p><p class="speaker-desc">Referência em fade e barba, Will Salon vem de São Paulo para mostrar no palco as técnicas de degradê e acabamento que elevam o padrão do atendimento. Uma aula para quem busca precisão, simetria e um resultado que o cliente percebe na hora.</p></div>
       </article>
       <article class="speaker">
         <div class="speaker-photo"><img src="assets/diogo-silva.webp?v=2" alt="Diogo Silva, palestrante do Fortal Barber" width="648" height="1000" loading="lazy"></div>
-        <div class="speaker-body"><p class="speaker-topic">Corte na tesoura</p><h3>Diogo Silva</h3><p>Recife · PE</p></div>
+        <div class="speaker-body"><p class="speaker-topic">Corte na tesoura</p><h3>Diogo Silva</h3><p>Recife · PE</p><p class="speaker-desc">Direto de Recife, Diogo Silva traz o corte na tesoura, a técnica que separa o barbeiro comum do profissional completo. Ele mostra como trabalhar volume, textura e caimento com domínio da tesoura, do básico ao acabamento.</p></div>
       </article>
       <article class="speaker">
         <div class="speaker-photo"><img src="assets/lucas-monzo.webp" alt="Lucas Monzo, palestrante do Fortal Barber" width="774" height="1200" loading="lazy"></div>
-        <div class="speaker-body"><p class="speaker-topic">Gestão e liderança</p><h3>Lucas Monzo</h3><p>São Paulo · SP</p></div>
+        <div class="speaker-body"><p class="speaker-topic">Gestão e liderança</p><h3>Lucas Monzo</h3><p>São Paulo · SP</p><p class="speaker-desc">Lucas Monzo, de São Paulo, fala sobre gestão e liderança na barbearia: como organizar a equipe, cuidar dos números e transformar a cadeira em um negócio que cresce. Conteúdo para quem quer ir além do corte e crescer como dono.</p></div>
       </article>
     </div>
   </div>
